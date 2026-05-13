@@ -1,5 +1,6 @@
 # Node modules
 node_modules/
+frontend/node_modules/
 
 # Environment variables
 .env
@@ -16,8 +17,9 @@ yarn-error.log*
 Thumbs.db
 
 # Build outputs
-dist/
 build/
+frontend/build/
+dist/
 
 # IDE files
 .vscode/

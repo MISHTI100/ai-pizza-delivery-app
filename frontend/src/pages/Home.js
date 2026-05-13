@@ -17,7 +17,7 @@ const pizzas = [
     _id: "2",
     name: "Cheese Burst",
     description: "Cheesy goodness with extra cheese",
-    image: "/images/cheeseburst.jpg",
+    image: "/images/cheeseburst1.jpg",
     category: "Vegetarian",
     price: 350,
   },

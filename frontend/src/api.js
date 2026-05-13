@@ -2,7 +2,7 @@
 import axios from "axios";
 
 // Replace with your Render backend URL
-const BASE_URL = "https://mern-backend-1-js6k.onrender.com/";
+const BASE_URL = "https://ai-pizza-backend.onrender.com";
 
 // Axios instance
 const api = axios.create({
